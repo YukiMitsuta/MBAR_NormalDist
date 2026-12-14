@@ -1,0 +1,10 @@
+dim     2
+Temp    0.5
+k_B     1.0
+N_A     1.0
+#usempi False
+usempi True
+usecupyQ True
+chkSkewnessQ  True
+skewnessTH        0.0
+SkewNormalDistQ   True

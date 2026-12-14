@@ -1,0 +1,5 @@
+dim     2
+Temp    0.5
+k_B     1.0
+N_A     1.0
+usecupyQ False
