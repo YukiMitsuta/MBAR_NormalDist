@@ -2,6 +2,8 @@
 
 English | [日本語](./README_JP.md)
 
+![MBAR workflow](./workflow_en.png)
+
 A Python script for calculating a free-energy surface (potential of mean force, PMF) from multiple umbrella-sampling windows using normal or skewed distribution models. It also provides a mode that uses samples directly and a path-integration mode based on Umbrella Integration.
 
 ## Quick start (CPU, normal distributions)
@@ -906,4 +908,3 @@ References:
 4. **Skewed distributions / EM:** Mondal, S.; Arellano-Valle, R. B.; Genton, M. G. A Multivariate Modified Skew-Normal Distribution. *Stat. Pap.* **2024**, *65* (2), 511-555. DOI: [10.1007/s00362-023-01397-1](https://doi.org/10.1007/s00362-023-01397-1).
 5. **Umbrella Integration:** Kästner, J.; Thiel, W. Bridging the Gap between Thermodynamic Integration and Umbrella Sampling Provides a Novel Analysis Method: "Umbrella Integration." *J. Chem. Phys.* **2005**, *123* (14), 144104. DOI: [10.1063/1.2052648](https://doi.org/10.1063/1.2052648).
 6. **CDF approximation:** Bhaduri, R. K.; Jennings, B. K. Note on the error function. *American Journal of Physics* **1976**, *44* (6), 590-592.
-
